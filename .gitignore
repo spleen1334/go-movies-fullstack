@@ -1,0 +1,41 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Build outputs and binaries
+bin/
+build/
+dist/
+go-movies-back-end/gomovies
+go-movies-back-end/postgres-data/
+go-movies-front-end/build/
+go-movies-front-end/node_modules/
+
+# Local environment/config
+.env
+.env.*
+!.env.example
+go-movies-front-end/.env.local
+go-movies-front-end/.env.*.local
+go-movies-back-end/.env
+go-movies-back-end/.env.*
+!go-movies-back-end/.env.example
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
